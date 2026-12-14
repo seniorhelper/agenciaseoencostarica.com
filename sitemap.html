@@ -8,12 +8,12 @@
   <link rel="canonical" href="https://agenciaseoencostarica.com/sitemap.html" />
   <meta name="robots" content="index, follow" />
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23006847'/%3E%3Cpath d='M20 62 L50 28 L80 62' fill='none' stroke='%23ffffff' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='50' cy='70' r='8' fill='%23f4b400'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2357e38a'/%3E%3Cpath d='M20 62 L50 28 L80 62' fill='none' stroke='%23013024' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='50' cy='70' r='8' fill='%23f4b400'/%3E%3C/svg%3E" />
   <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/seniorhelper/agenciaseoencostarica.com/main/images/agencia-seo-en-costa-rica-favicon.png" />
   <meta name="theme-color" content="#006847" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;0,9..144,900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root{--jungle:#006847;--jungle-deep:#02452f;--jungle-dark:#013024;--leaf:#1faa59;--lime:#8ed081;--gold:#f4b400;--gold-deep:#d99000;--ocean:#0a7ea4;--sky:#5ec5e0;--cream:#fbf7ee;--foam:#e6f7f4;--ink:#14201b;--ink-soft:#3d4f47;--muted:#6b7d74;--white:#fff;--header-h:104px;--radius:16px;--shadow:0 10px 40px rgba(2,69,47,0.12);}
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
@@ -33,14 +33,14 @@
     .header-wa{display:inline-flex;align-items:center;gap:7px;background:#25d366;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none;}
     @media(max-width:860px){.header-nav a:not(.header-wa){display:none;}}
     .sm-hero{background:linear-gradient(120deg,var(--jungle-dark),var(--jungle-deep));color:#fff;padding:56px 24px;text-align:center;}
-    .sm-hero h1{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(2rem,4vw,2.8rem);margin-bottom:8px;}
+    .sm-hero h1{font-family:'Inter', system-ui, sans-serif;font-weight:900;font-size:clamp(2rem,4vw,2.8rem);margin-bottom:8px;}
     .sm-hero h1 .hl{color:var(--gold);font-style:italic;}
     .sm-hero p{color:rgba(255,255,255,0.82);max-width:60ch;margin:0 auto;}
     .sm-main{max-width:1000px;margin:0 auto;padding:60px 24px 80px;}
     .sm-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
     .sm-card{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px 26px;border-top:4px solid var(--leaf);}
     .sm-card.net{border-top-color:var(--gold);} .sm-card.global{border-top-color:var(--sky);}
-    .sm-card h2{font-family:'Fraunces',serif;font-weight:800;font-size:1.3rem;color:var(--jungle-deep);margin-bottom:16px;display:flex;align-items:center;gap:10px;}
+    .sm-card h2{font-family:'Inter', system-ui, sans-serif;font-weight:800;font-size:1.3rem;color:var(--jungle-deep);margin-bottom:16px;display:flex;align-items:center;gap:10px;}
     .sm-card ul{list-style:none;display:flex;flex-direction:column;gap:11px;}
     .sm-card ul li a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink-soft);font-size:0.97rem;font-weight:500;transition:color 0.2s,transform 0.2s;}
     .sm-card ul li a:hover{color:var(--leaf);transform:translateX(3px);}
@@ -55,6 +55,14 @@
     /* 390px fit */
     html, body { overflow-x: clip; }
     @media (max-width: 480px) { .header-wa { font-size: 0; gap: 0; padding: 9px 11px; } .header-wa span { font-size: 18px; } }
+
+    /* signature heart */
+    .heartline { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 18px; font-size: 13px; }
+    .heartline a { color: var(--jungle-deep); text-decoration: none; font-weight: 600; }
+    .heartline a:hover { color: var(--leaf); }
+    .heartline svg { width: 18px; height: 18px; animation: hbeat 1.4s ease-in-out infinite; transform-origin: center; }
+    @keyframes hbeat { 0%,100% { transform: scale(1); } 14% { transform: scale(1.25); } 28% { transform: scale(1); } 42% { transform: scale(1.18); } 70% { transform: scale(1); } }
+    @media (prefers-reduced-motion: reduce) { .heartline svg { animation: none; } }
   </style>
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6Z0ZDZK9CS"></script>
@@ -75,6 +83,7 @@
       <a href="/" data-en="Home" data-es="Inicio">Inicio</a>
       <a href="/servicios/" data-en="Services" data-es="Servicios">Servicios</a>
       <a href="/como-funciona/" data-en="How It Works" data-es="Cómo Funciona">Cómo Funciona</a>
+    <a href="/blog/" data-en="Resources" data-es="Recursos">Recursos</a>
       <a href="https://wa.me/17202496588" target="_blank" rel="noopener" class="header-wa">💬 WhatsApp</a>
     </nav>
   </header>
@@ -92,6 +101,9 @@
           <li><a href="/" data-en="Home — SEO, AIO & NFC funnels" data-es="Inicio — SEO, AIO y embudos NFC">Inicio — SEO, AIO y embudos NFC</a></li>
           <li><a href="/servicios/" data-en="Services" data-es="Servicios">Servicios</a></li>
           <li><a href="/como-funciona/" data-en="How It Works (NFC Sales Funnel)" data-es="Cómo Funciona (Embudo NFC)">Cómo Funciona (Embudo NFC)</a></li>
+          <li><a href="/blog/" data-en="Resources" data-es="Recursos">Recursos</a></li>
+          <li><a href="/blog/agentes-ia-whatsapp-pymes-costa-rica/" data-en="AI agents and WhatsApp for Costa Rican SMBs" data-es="Agentes de IA y WhatsApp para pymes en Costa Rica">Agentes de IA y WhatsApp para pymes en Costa Rica</a></li>
+          <li><a href="/blog/modo-ia-google-costa-rica/" data-en="Google AI Mode in Spanish" data-es="Modo IA de Google en español">Modo IA de Google en español</a></li>
           <li><a href="/contacto/" data-en="Contact / Barter" data-es="Contacto / Trueque">Contacto / Trueque</a></li>
           <li><a href="/politica-de-privacidad/" data-en="Privacy Policy" data-es="Política de Privacidad">Política de Privacidad</a></li>
         </ul>
@@ -131,6 +143,7 @@
     <img class="f-logo" src="https://raw.githubusercontent.com/seniorhelper/agenciaseoencostarica.com/main/images/agencia-seo-en-costa-rica-logo.png" alt="Agencia SEO en Costa Rica" width="240" />
     <p>© 2026 AgenciaSeoEnCostaRica.com — <span data-en="All rights reserved." data-es="Todos los derechos reservados.">Todos los derechos reservados.</span></p>
     <p class="powered">🌴 <span data-en="Powered by" data-es="Desarrollado por">Desarrollado por</span> <a href="https://www.eyetoad.com" target="_blank" rel="nofollow noopener">Eye To Ad Media</a></p>
+    <div class="heartline"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ff2d4a" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 4.8 6.2 4.8c2.1 0 3.7 1.1 4.6 2.7h2.4c.9-1.6 2.5-2.7 4.6-2.7 3.5 0 5.3 3.6 3.8 7C19.5 16.4 12 21 12 21z"/></svg><a href="https://eyetoad.com/">¿Necesitas un sitio web?</a></div>
   </footer>
 
   <script>

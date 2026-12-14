@@ -11,12 +11,12 @@
   <link rel="alternate" hreflang="en" href="https://agenciaseoencostarica.com/politica-de-privacidad/" />
   <link rel="alternate" hreflang="x-default" href="https://agenciaseoencostarica.com/politica-de-privacidad/" />
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23006847'/%3E%3Cpath d='M20 62 L50 28 L80 62' fill='none' stroke='%23ffffff' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='50' cy='70' r='8' fill='%23f4b400'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2357e38a'/%3E%3Cpath d='M20 62 L50 28 L80 62' fill='none' stroke='%23013024' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='50' cy='70' r='8' fill='%23f4b400'/%3E%3C/svg%3E" />
   <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/seniorhelper/agenciaseoencostarica.com/main/images/agencia-seo-en-costa-rica-favicon.png" />
   <meta name="theme-color" content="#006847" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;0,9..144,900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root{--jungle:#006847;--jungle-deep:#02452f;--jungle-dark:#013024;--leaf:#1faa59;--gold:#f4b400;--gold-deep:#d99000;--ocean:#0a7ea4;--cream:#fbf7ee;--foam:#e6f7f4;--ink:#14201b;--ink-soft:#3d4f47;--muted:#6b7d74;--white:#fff;--header-h:104px;--radius:16px;}
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
@@ -38,9 +38,9 @@
     .doc{max-width:840px;margin:0 auto;padding:64px 24px 80px;}
     .doc .crumbs{font-size:13px;color:var(--muted);margin-bottom:14px;}
     .doc .crumbs a{color:var(--leaf);text-decoration:none;}
-    .doc h1{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(2rem,4vw,2.8rem);color:var(--jungle-deep);margin-bottom:8px;}
+    .doc h1{font-family:'Inter', system-ui, sans-serif;font-weight:900;font-size:clamp(2rem,4vw,2.8rem);color:var(--jungle-deep);margin-bottom:8px;}
     .doc .updated{font-size:13px;color:var(--muted);margin-bottom:32px;}
-    .doc h2{font-family:'Fraunces',serif;font-weight:800;font-size:1.4rem;color:var(--jungle-deep);margin:32px 0 10px;}
+    .doc h2{font-family:'Inter', system-ui, sans-serif;font-weight:800;font-size:1.4rem;color:var(--jungle-deep);margin:32px 0 10px;}
     .doc p{margin-bottom:14px;color:var(--ink-soft);}
     .doc ul{margin:0 0 16px 22px;color:var(--ink-soft);}
     .doc ul li{margin-bottom:7px;}
@@ -56,6 +56,14 @@
     /* 390px fit */
     html, body { overflow-x: clip; }
     @media (max-width: 480px) { .header-wa { font-size: 0; gap: 0; padding: 9px 11px; } .header-wa span { font-size: 18px; } }
+
+    /* signature heart */
+    .heartline { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 18px; font-size: 13px; }
+    .heartline a { color: var(--jungle-deep); text-decoration: none; font-weight: 600; }
+    .heartline a:hover { color: var(--leaf); }
+    .heartline svg { width: 18px; height: 18px; animation: hbeat 1.4s ease-in-out infinite; transform-origin: center; }
+    @keyframes hbeat { 0%,100% { transform: scale(1); } 14% { transform: scale(1.25); } 28% { transform: scale(1); } 42% { transform: scale(1.18); } 70% { transform: scale(1); } }
+    @media (prefers-reduced-motion: reduce) { .heartline svg { animation: none; } }
   </style>
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6Z0ZDZK9CS"></script>
@@ -76,6 +84,7 @@
       <a href="/" data-en="Home" data-es="Inicio">Inicio</a>
       <a href="/servicios/" data-en="Services" data-es="Servicios">Servicios</a>
       <a href="/como-funciona/" data-en="How It Works" data-es="Cómo Funciona">Cómo Funciona</a>
+    <a href="/blog/" data-en="Resources" data-es="Recursos">Recursos</a>
       <a href="https://wa.me/17202496588" target="_blank" rel="noopener" class="header-wa">💬 WhatsApp</a>
     </nav>
   </header>
@@ -100,7 +109,7 @@
       <h2>Cookies and advertising</h2>
       <p>This site may use cookies and third-party services, including Google services and advertising partners, to understand traffic and show relevant ads. Third-party vendors, including Google, use cookies to serve ads based on prior visits to this or other websites. You can opt out of personalized advertising through Google Ads Settings.</p>
       <h2>Forms</h2>
-      <p>Our contact form is processed by FormSubmit, which delivers your message to our email. We use anti-spam measures to protect the form. Please do not include sensitive data such as passwords or payment card numbers in the form.</p>
+      <p>Our contact form sends your message directly to the lead system operated by Eye To Ad Media, which delivers it to our team. We use anti-spam measures to protect the form. Please do not include sensitive data such as passwords or payment card numbers in the form.</p>
       <h2>Third-party links</h2>
       <p>Our site links to other websites in our network and to partners. We are not responsible for the privacy practices of those external sites.</p>
       <h2>Your choices</h2>
@@ -124,7 +133,7 @@
       <h2>Cookies y publicidad</h2>
       <p>Este sitio puede usar cookies y servicios de terceros, incluidos servicios de Google y socios publicitarios, para entender el tráfico y mostrar anuncios relevantes. Los proveedores externos, incluido Google, usan cookies para mostrar anuncios según visitas previas a este u otros sitios. Puedes desactivar la publicidad personalizada en la Configuración de anuncios de Google.</p>
       <h2>Formularios</h2>
-      <p>Nuestro formulario de contacto es procesado por FormSubmit, que entrega tu mensaje a nuestro correo. Usamos medidas anti-spam para proteger el formulario. Por favor, no incluyas datos sensibles como contraseñas o números de tarjeta en el formulario.</p>
+      <p>Nuestro formulario de contacto envía tu mensaje directamente al sistema de contactos operado por Eye To Ad Media, que lo entrega a nuestro equipo. Usamos medidas anti-spam para proteger el formulario. Por favor, no incluyas datos sensibles como contraseñas o números de tarjeta en el formulario.</p>
       <h2>Enlaces a terceros</h2>
       <p>Nuestro sitio enlaza a otros sitios de nuestra red y a socios. No somos responsables de las prácticas de privacidad de esos sitios externos.</p>
       <h2>Tus opciones</h2>
@@ -148,7 +157,7 @@
       <h2>Cookies y publicidad</h2>
       <p>Este sitio puede usar cookies y servicios de terceros, incluidos servicios de Google y socios publicitarios, para entender el tráfico y mostrar anuncios relevantes. Los proveedores externos, incluido Google, usan cookies para mostrar anuncios según visitas previas a este u otros sitios. Puedes desactivar la publicidad personalizada en la Configuración de anuncios de Google.</p>
       <h2>Formularios</h2>
-      <p>Nuestro formulario de contacto es procesado por FormSubmit, que entrega tu mensaje a nuestro correo. Usamos medidas anti-spam para proteger el formulario. Por favor, no incluyas datos sensibles como contraseñas o números de tarjeta en el formulario.</p>
+      <p>Nuestro formulario de contacto envía tu mensaje directamente al sistema de contactos operado por Eye To Ad Media, que lo entrega a nuestro equipo. Usamos medidas anti-spam para proteger el formulario. Por favor, no incluyas datos sensibles como contraseñas o números de tarjeta en el formulario.</p>
       <h2>Enlaces a terceros</h2>
       <p>Nuestro sitio enlaza a otros sitios de nuestra red y a socios. No somos responsables de las prácticas de privacidad de esos sitios externos.</p>
       <h2>Tus opciones</h2>
@@ -166,11 +175,13 @@
       <a href="/" data-en="Home" data-es="Inicio">Inicio</a>
       <a href="/servicios/" data-en="Services" data-es="Servicios">Servicios</a>
       <a href="/como-funciona/" data-en="How It Works" data-es="Cómo Funciona">Cómo Funciona</a>
+    <a href="/blog/" data-en="Resources" data-es="Recursos">Recursos</a>
       <a href="/contacto/" data-en="Contact / Barter" data-es="Contacto / Trueque">Contacto / Trueque</a>
       <a href="/sitemap.html" data-en="Sitemap" data-es="Mapa del Sitio">Mapa del Sitio</a>
     </div>
     <p>© 2026 AgenciaSeoEnCostaRica.com — <span data-en="All rights reserved." data-es="Todos los derechos reservados.">Todos los derechos reservados.</span></p>
     <p class="powered">🌴 <span data-en="Powered by" data-es="Desarrollado por">Desarrollado por</span> <a href="https://www.eyetoad.com" target="_blank" rel="nofollow noopener">Eye To Ad Media</a></p>
+    <div class="heartline"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ff2d4a" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 4.8 6.2 4.8c2.1 0 3.7 1.1 4.6 2.7h2.4c.9-1.6 2.5-2.7 4.6-2.7 3.5 0 5.3 3.6 3.8 7C19.5 16.4 12 21 12 21z"/></svg><a href="https://eyetoad.com/">¿Necesitas un sitio web?</a></div>
   </footer>
 
   <script>
@@ -181,42 +192,6 @@
       document.querySelectorAll('[data-en]').forEach(el=>{const t=el.getAttribute('data-'+lang); if(t!==null) el.innerHTML=t;});
     }
   </script>
-<script>
-/* Lead forms: FormSubmit AJAX, address assembled at runtime */
-(function(){
-  var T0=Date.now(), D=document;
-  function ad(el){try{return atob(el.getAttribute('data-a'))+String.fromCharCode(64)+atob(el.getAttribute('data-b'));}catch(x){return '';}}
-  function es(){var l=(D.documentElement.getAttribute('lang')||'en').toLowerCase();return l.indexOf('es')===0;}
-  var M={en:{wait:'Give the form a moment, then send again.',req:'Please fill in the required fields.',sending:'Sending…',ok:'Sent. We’ll get back to you shortly.',err:'That did not go through. Please call 1-800-481-8638.'},
-         es:{wait:'Dale un momento al formulario y envíalo de nuevo.',req:'Por favor completa los campos requeridos.',sending:'Enviando…',ok:'Enviado. Te responderemos pronto.',err:'No se pudo enviar. Por favor llama al 1-800-481-8638.'}};
-  function t(k){return (es()?M.es:M.en)[k];}
-  D.addEventListener('click',function(ev){
-    var a=ev.target&&ev.target.closest?ev.target.closest('a.eml'):null; if(!a)return;
-    var m=ad(a); if(!m)return; ev.preventDefault();
-    window.location.href='mai'+'lto:'+m+(a.getAttribute('data-q')||'');
-  });
-  Array.prototype.forEach.call(D.querySelectorAll('form[data-fs]'),function(f){
-    var st=f.querySelector('.fs-status');
-    if(!st){st=D.createElement('p');st.className='fs-status';st.setAttribute('role','status');st.setAttribute('aria-live','polite');st.style.cssText='margin:10px 0 0;font-weight:600;font-size:.95rem';f.appendChild(st);}
-    function say(k,good){st.textContent=t(k);st.style.color=good?'#15803d':'#b91c1c';}
-    var busy=false;
-    f.addEventListener('submit',function(e){
-      e.preventDefault(); e.stopImmediatePropagation();
-      if(busy)return;
-      var hp=f.querySelector('[name="_honey"]'); if(hp&&hp.value)return;
-      if(Date.now()-T0<3500){say('wait');return;}
-      if(!f.checkValidity()){if(f.reportValidity)f.reportValidity();say('req');return;}
-      var to=ad(f); if(!to){say('err');return;}
-      var b=f.querySelector('[type="submit"]'); busy=true; if(b)b.disabled=true;
-      st.textContent=t('sending'); st.style.color='';
-      fetch('https://formsubmit.co/ajax/'+to,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
-        .then(function(r){return r.json().catch(function(){return {};});})
-        .then(function(j){if(j&&String(j.success)==='true'){say('ok',true);f.reset();}else{say('err');}})
-        .catch(function(){say('err');})
-        .then(function(){busy=false;if(b)b.disabled=false;});
-    },true);
-  });
-})();
-</script>
+<script src="/assets/leadnet.js" defer></script>
 </body>
 </html>
