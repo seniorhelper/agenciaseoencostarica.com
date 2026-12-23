@@ -1,5 +1,5 @@
 # robots.txt — agenciaseoencostarica.com
-# Operated by Eye To Ad Media — info@eyetoad.com
+# Eye To Ad Media
 
 User-agent: *
 Allow: /

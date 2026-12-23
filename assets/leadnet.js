@@ -5,8 +5,8 @@
   var M={
     en:{req:'Please fill in the required fields.',wait:'Please take a moment to review your message, then send again.',sending:'Sending…',
         ok:'Thank you! Your message is in and we will reply shortly.',err:'We could not confirm that your message went through. Please call 1-800-481-8638.'},
-    es:{req:'Por favor completa los campos requeridos.',wait:'Tómate un momento para revisar tu mensaje y envíalo de nuevo.',sending:'Enviando…',
-        ok:'¡Gracias! Recibimos tu mensaje y te respondemos pronto.',err:'No pudimos confirmar que tu mensaje se enviara. Por favor llama al 1-800-481-8638.'}
+    es:{req:'Por favor complete los campos requeridos.',wait:'Tómese un momento para revisar su mensaje y envíelo de nuevo.',sending:'Enviando…',
+        ok:'¡Gracias! Recibimos su mensaje y le respondemos pronto.',err:'No pudimos confirmar que su mensaje se enviara. Por favor llame al 1-800-481-8638.'}
   };
   function t(k){return (es()?M.es:M.en)[k];}
   function endpoint(){return ['https://clients','.eyetoad.com','/lead/','send.php'].join('');}
