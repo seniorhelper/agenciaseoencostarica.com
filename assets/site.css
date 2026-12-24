@@ -16,7 +16,7 @@
       --cream:       #fbf7ee;
       --ink:         #14201b;
       --ink-soft:    #3d4f47;
-      --muted:       #6b7d74;
+      --muted:       #64756c;
       --white:       #ffffff;
       --cr-red:      #ce1126;
       --cr-blue:     #002b7f;
@@ -343,7 +343,7 @@
     .footer-col ul li a:hover { color: var(--leaf); }
     .footer-bottom { border-top: 1px solid rgba(2,69,47,0.12); padding-top: 24px; text-align: center; font-size: 12px; max-width: 1140px; margin: 0 auto; color: var(--muted); }
     .footer-bottom .powered { margin-top: 8px; }
-    .footer-bottom .powered a { color: var(--gold-deep); text-decoration: none; font-weight: 700; }
+    .footer-bottom .powered a { color: #8f6000; text-decoration: none; font-weight: 700; }
 
     /* reveal */
     .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
@@ -517,7 +517,7 @@
 .card { display: block; background: #fff; border: 1px solid rgba(2,69,47,0.12); border-radius: 12px; padding: 20px; box-shadow: 0 4px 18px rgba(2,69,47,0.06); text-decoration: none !important; color: inherit !important; }
 .card h3 { margin: 0 0 8px !important; font-size: 1.12rem !important; color: var(--jungle-deep) !important; }
 .card p { font-size: 0.97rem !important; margin: 0 !important; line-height: 1.6 !important; }
-.card .k { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--leaf); margin-bottom: 6px; }
+.card .k { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color:#137a40; margin-bottom: 6px; }
 .faqs { margin: 18px 0; display: flex; flex-direction: column; gap: 10px; }
 .faqs details { background: #fff; border: 1px solid rgba(2,69,47,0.12); border-radius: 10px; }
 .faqs summary { cursor: pointer; padding: 16px 18px; font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; gap: 12px; }
@@ -567,3 +567,4 @@
 .calc input, .calc select { width: 100%; margin-top: 6px; border: 1.5px solid #cfdcd5; border-radius: 10px; padding: 11px 12px; font: 16px 'Outfit', sans-serif; color: var(--ink); background: #fff; }
 .calc output { display: block; margin-top: 16px; font-size: 1.15rem; font-weight: 700; color: var(--jungle-deep); }
 .msg { background: #e6f7f4; border-radius: 12px; padding: 16px 18px; margin: 16px 0; color: var(--ink); }
+footer a[href*="costarica-seo.com"]{color:#0a6c8c;text-decoration:underline}
